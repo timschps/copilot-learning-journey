@@ -1,0 +1,14 @@
+{
+  "name": "learning-journey",
+  "description": "Analyze your Copilot CLI learning journey — see your evolution, get next-step recommendations, and estimate ROI.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tim Schaeps"
+  },
+  "homepage": "https://github.com/timschps/copilot-learning-journey",
+  "repository": "https://github.com/timschps/copilot-learning-journey.git",
+  "license": "MIT",
+  "keywords": ["learning", "analytics", "productivity", "ROI", "journey", "copilot"],
+  "category": "productivity",
+  "skills": "skills/"
+}

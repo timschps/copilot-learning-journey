@@ -13,24 +13,24 @@ A GitHub Copilot CLI skill that analyzes your local session history to reveal yo
 
 ## Installation
 
-### Option 1: Direct Install (Recommended)
+### Option 1: Plugin Install (Recommended)
 
-Copy the `skills/` folder into your Copilot CLI plugins directory:
+From within Copilot CLI, run:
+
+```
+/plugin install timschps/copilot-learning-journey
+```
+
+That's it! The skill is immediately available.
+
+### Option 2: Manual Install
 
 ```bash
 # macOS/Linux
-cp -r skills/ ~/.copilot/installed-plugins/learning-journey/skills/
+git clone https://github.com/timschps/copilot-learning-journey.git ~/.copilot/installed-plugins/_direct/timschps--copilot-learning-journey
 
 # Windows (PowerShell)
-Copy-Item -Recurse skills\ "$env:USERPROFILE\.copilot\installed-plugins\learning-journey\skills\"
-```
-
-### Option 2: From a Plugin Marketplace
-
-If published to a Copilot CLI plugin marketplace, install via:
-
-```
-/plugin install <marketplace>/learning-journey
+git clone https://github.com/timschps/copilot-learning-journey.git "$env:USERPROFILE\.copilot\installed-plugins\_direct\timschps--copilot-learning-journey"
 ```
 
 ### Option 3: Repository-level
