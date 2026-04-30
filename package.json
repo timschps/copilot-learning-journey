@@ -1,0 +1,20 @@
+{
+  "name": "copilot-learning-journey",
+  "version": "1.0.0",
+  "description": "GitHub Copilot CLI skill that analyzes your session history to reveal your learning evolution, suggest next steps, and estimate ROI",
+  "author": "Tim Schaeps",
+  "license": "MIT",
+  "keywords": [
+    "copilot",
+    "cli",
+    "skill",
+    "learning",
+    "analytics",
+    "productivity",
+    "ROI"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/timschaeps/copilot-learning-journey"
+  }
+}
